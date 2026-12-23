@@ -1,32 +1,47 @@
-# 💫 About Me:
-🚀 WordPress & WooCommerce Expert with 13,000+ Upwork hours, 90+ successful projects, and $100K+ earned.<br><br>I help businesses build, optimize, and scale WordPress websites, WooCommerce stores, and multi-vendor marketplaces.<br><br>Whether you need a custom plugin, API integration, marketplace functionality, performance optimization, or ongoing development support, I deliver solutions that are maintainable, scalable, and built for long-term growth.<br><br>My expertise includes:<br><br>✔ Custom WordPress Plugin Development<br>✔ WooCommerce Development & Customization<br>✔ Dokan & Multi-Vendor Marketplaces<br>✔ Membership & Subscription Systems<br>✔ Custom API Integrations<br>✔ Payment Gateway Integrations<br>✔ Elementor, Gutenberg & WPBakery<br>✔ Website Performance Optimization<br>✔ WordPress Security & Maintenance<br>✔ Custom PHP Development<br><br>Recent project highlights:<br><br>• Built and maintained enterprise WordPress platforms<br>• Developed advanced WooCommerce marketplace solutions<br>• Created custom automation workflows through APIs<br>• Improved site performance and reduced server load<br>• Managed long-term development for growing businesses<br><br>Why clients continue working with me:<br><br>✓ Clean, scalable code<br>✓ Fast communication<br>✓ Reliable delivery<br>✓ Long-term support<br>✓ Strong problem-solving skills<br><br>If you're looking for a WordPress developer who can solve complex technical challenges—not just install plugins—I'd be happy to discuss your project.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Pradeep Shekhawat, WordPress and WooCommerce developer. Custom plugins, API integrations and AI automation." width="100%">
+</picture>
 
+I build custom WordPress plugins, WooCommerce stores and the integrations that connect them to the rest of a business. I have worked with PHP and WordPress for more than 10 years, from Dokan marketplaces and payment gateways to long-running sites on AWS.
 
-# 🧩 Featured Projects:
+**120+ Upwork contracts completed** · **12,900+ hours** · **$100K+ earned**
+
+[![WordPress.org profile](https://img.shields.io/badge/WordPress.org-Plugins-2271b1?logo=wordpress&logoColor=white)](https://profiles.wordpress.org/robustdecoders/#content-plugins) [![Upwork profile](https://img.shields.io/badge/Upwork-Hire%20me-108a00?logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01c93dc3823572e49f) [![Robust Decoders website](https://img.shields.io/badge/Website-robustdecoders.com-24292f)](https://robustdecoders.com)
+
+## WordPress.org plugins
+
+Free, open source, and published under the [Robust Decoders](https://profiles.wordpress.org/robustdecoders/) account.
+
+| Plugin | What it does | Version | Links |
+| :--- | :--- | :--- | :--- |
+| **[Dynamic Maintenance Mode](https://wordpress.org/plugins/dynamic-maintenance-mode/)** | Maintenance and coming soon pages with scheduling, access rules, a page designer and fatal error protection | [![Version](https://img.shields.io/wordpress/plugin/v/dynamic-maintenance-mode?label=&color=2271b1)](https://wordpress.org/plugins/dynamic-maintenance-mode/) | [Directory](https://wordpress.org/plugins/dynamic-maintenance-mode/) · [Source](https://github.com/pradeepshekhawat/dynamic-maintenance-mode) |
+| **[StackPulse](https://wordpress.org/plugins/stackpulse/)** | Scores the health of every installed plugin, warns when one is closed or abandoned, and suggests maintained alternatives | [![Version](https://img.shields.io/wordpress/plugin/v/stackpulse?label=&color=2271b1)](https://wordpress.org/plugins/stackpulse/) | [Directory](https://wordpress.org/plugins/stackpulse/) · [Source](https://github.com/pradeepshekhawat/stackpulse) |
+
+Install either one with WP-CLI:
+
+```bash
+wp plugin install dynamic-maintenance-mode --activate
+wp plugin install stackpulse --activate
+```
+
+## In development
+
 | Project | What it does | Status |
-|---|---|---|
-| [**StackPulse**](https://github.com/pradeepshekhawat/stackpulse) | Scores the health of every installed plugin, warns you when one is closed or abandoned, and suggests maintained alternatives | [On WordPress.org](https://wordpress.org/plugins/stackpulse/) |
-| [**Dynamic Maintenance Mode**](https://github.com/pradeepshekhawat/dynamic-maintenance-mode) | Maintenance and coming soon pages with scheduling, access rules, a page designer and fatal error protection | [On WordPress.org](https://wordpress.org/plugins/dynamic-maintenance-mode/) |
-| [**SiteReins**](https://github.com/pradeepshekhawat/sitereins) | Turns a WordPress site into an MCP server for AI agents, with per-agent permissions, approvals and an activity log | Early release (0.1.0) |
-| [**CardX Payment Gateway**](https://github.com/pradeepshekhawat/woocommerce-cardx-payment-gateway) | WooCommerce card payments through the CardX Lightbox | In development |
+| :--- | :--- | :--- |
+| **[SiteReins](https://github.com/pradeepshekhawat/sitereins)** | Turns a WordPress site into an MCP server for AI agents, with per-agent permissions, approvals and an activity log | Early release, 0.1.0 |
+| **[CardX Payment Gateway](https://github.com/pradeepshekhawat/woocommerce-cardx-payment-gateway)** | Takes WooCommerce card payments through the CardX Lightbox | Not ready for live stores |
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=pradeepshekhawat&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=pradeepshekhawat&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=pradeepshekhawat&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## What I work on
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=pradeepshekhawat&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+| Area | Details |
+| :--- | :--- |
+| **WordPress** | Custom plugins and themes, Gutenberg, Elementor, ACF, REST API |
+| **WooCommerce** | Checkout customization, subscriptions, memberships, Dokan marketplaces, payment gateways |
+| **AI and automation** | OpenAI, Claude and Gemini APIs, MCP, n8n, Zapier, HubSpot and other CRMs |
+| **Performance and security** | Core Web Vitals, hardening, malware removal, migrations |
+| **Languages and tools** | PHP, JavaScript, TypeScript, React, Next.js, Node.js, Laravel, MySQL, AWS, Cloudflare |
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Work with me
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=pradeepshekhawat&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/?username=pradeepshekhawat&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+For a custom plugin, a WooCommerce build or an integration, [message me on Upwork](https://www.upwork.com/freelancers/~01c93dc3823572e49f). For a problem with one of my plugins, use its support forum: [Dynamic Maintenance Mode](https://wordpress.org/support/plugin/dynamic-maintenance-mode/) or [StackPulse](https://wordpress.org/support/plugin/stackpulse/).
