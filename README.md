@@ -9,6 +9,17 @@ I build custom WordPress plugins, WooCommerce stores and the integrations that c
 
 [![WordPress.org profile](https://img.shields.io/badge/WordPress.org-Plugins-2271b1?logo=wordpress&logoColor=white)](https://profiles.wordpress.org/robustdecoders/#content-plugins) [![Upwork profile](https://img.shields.io/badge/Upwork-Hire%20me-108a00?logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01c93dc3823572e49f) [![Robust Decoders website](https://img.shields.io/badge/Website-robustdecoders.com-24292f)](https://robustdecoders.com)
 
+## Websites and profiles
+
+| Name | What it is |
+| :--- | :--- |
+| **[Robust Decoders](https://robustdecoders.com)** | My team. AI apps and agents, WordPress, web and mobile development |
+| **[VahanView](https://vahanview.com)** | Prices, specifications and side-by-side comparisons for cars, bikes and other vehicles in India |
+| **[WP Experts](https://wpexperts.in)** | WordPress plugin reviews, setup guides and a searchable hooks reference |
+| **[Robust Decoders on WordPress.org](https://profiles.wordpress.org/robustdecoders/)** | Our free, open source plugins |
+| **[Pradeep Shekhawat on Upwork](https://www.upwork.com/freelancers/~01c93dc3823572e49f)** | Work history and hiring |
+| **[Pradeep Shekhawat on Stack Overflow](https://stackoverflow.com/users/4546283/pradeep-shekhawat)** | Questions and answers |
+
 ## WordPress.org plugins
 
 Free, open source, and published under the [Robust Decoders](https://profiles.wordpress.org/robustdecoders/) account.
