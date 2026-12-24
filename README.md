@@ -1,13 +1,41 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Pradeep Shekhawat, WordPress and WooCommerce developer. Custom plugins, API integrations and AI automation." width="100%">
+  <img src="assets/header-light.svg" alt="Pradeep Shekhawat, full-stack developer. AI integrations and web apps with MCP, LLM APIs, Laravel, React, Next.js and WordPress." width="100%">
 </picture>
 
-I build custom WordPress plugins, WooCommerce stores and the integrations that connect them to the rest of a business. I have worked with PHP and WordPress for more than 10 years, from Dokan marketplaces and payment gateways to long-running sites on AWS.
+I build web apps, AI integrations and the automations that connect them to the rest of a business. That includes MCP servers, features built on the OpenAI, Claude and Gemini APIs, Laravel backends, and React and Next.js frontends. Behind it are more than 10 years of PHP, WordPress and WooCommerce, from Dokan marketplaces and payment gateways to long-running sites on AWS.
 
 **120+ Upwork contracts completed** · **12,900+ hours** · **$100K+ earned**
 
 [![WordPress.org profile](https://img.shields.io/badge/WordPress.org-Plugins-2271b1?logo=wordpress&logoColor=white)](https://profiles.wordpress.org/robustdecoders/#content-plugins) [![Upwork profile](https://img.shields.io/badge/Upwork-Hire%20me-108a00?logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01c93dc3823572e49f) [![Robust Decoders website](https://img.shields.io/badge/Website-robustdecoders.com-24292f)](https://robustdecoders.com)
+
+## Tech stack
+
+**AI and automation**
+
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991) ![Claude API](https://img.shields.io/badge/Claude%20API-d97757?logo=claude&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini%20API-4285f4?logo=googlegemini&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-24292f?logo=modelcontextprotocol&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-ea4b71?logo=n8n&logoColor=white) ![Zapier](https://img.shields.io/badge/Zapier-ff4f00?logo=zapier&logoColor=white) ![HubSpot](https://img.shields.io/badge/HubSpot-ff7a59?logo=hubspot&logoColor=white)
+
+**Backend and cloud**
+
+![PHP](https://img.shields.io/badge/PHP-777bb4?logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-ff2d20?logo=laravel&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5fa04e?logo=nodedotjs&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479a1?logo=mysql&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232f3e) ![Cloudflare](https://img.shields.io/badge/Cloudflare-f38020?logo=cloudflare&logoColor=white)
+
+**Frontend**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232a?logo=react&logoColor=61dafb) ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![Redux](https://img.shields.io/badge/Redux-764abc?logo=redux&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0f766e?logo=tailwindcss&logoColor=white)
+
+**CMS and ecommerce**
+
+![WordPress](https://img.shields.io/badge/WordPress-2271b1?logo=wordpress&logoColor=white) ![WooCommerce](https://img.shields.io/badge/WooCommerce-873eff?logo=woocommerce&logoColor=white) ![Shopify](https://img.shields.io/badge/Shopify-5e8e3e?logo=shopify&logoColor=white) ![Magento 2](https://img.shields.io/badge/Magento%202-f26322) ![Stripe](https://img.shields.io/badge/Stripe-635bff?logo=stripe&logoColor=white)
+
+## Selected client projects
+
+| Project | What I worked on | Built with |
+| :--- | :--- | :--- |
+| **[Ticket Falcon](https://ticketfalcon.com)** | Event booking platform with seat booking, live availability and commission management for organizers | WordPress, WooCommerce, Dokan, Stripe |
+| **[SimonCRE](https://simoncre.com)** | Commercial real estate website, from Figma design to build, with lead capture synced to HubSpot | WordPress, Elementor, HubSpot API |
+| **[Pineapple Computers](https://www.pineapple.my)** | Development and maintenance of a multi-store IT and electronics shop in Malaysia | Magento 2 |
+| **[Fitinc](https://fitinc.in)** | Sportswear store with a custom frontend, advanced product filtering and an improved checkout | Shopify |
+| **[Talk to Canada](https://www.talktocanada.com)** | Full migration from Webflow to WordPress, keeping the design and SEO metadata | WordPress, Breakdance |
 
 ## Websites and profiles
 
@@ -47,12 +75,13 @@ wp plugin install stackpulse --activate
 
 | Area | Details |
 | :--- | :--- |
+| **AI features** | MCP servers and agent tools, chatbots and support assistants, content generation, smart product search |
+| **Automation** | n8n and Zapier workflows, order processing, lead capture, HubSpot and other CRMs |
+| **Web apps and APIs** | Laravel and PHP backends, React and Next.js frontends, REST APIs, webhooks |
 | **WordPress** | Custom plugins and themes, Gutenberg, Elementor, ACF, REST API |
 | **WooCommerce** | Checkout customization, subscriptions, memberships, Dokan marketplaces, payment gateways |
-| **AI and automation** | OpenAI, Claude and Gemini APIs, MCP, n8n, Zapier, HubSpot and other CRMs |
 | **Performance and security** | Core Web Vitals, hardening, malware removal, migrations |
-| **Languages and tools** | PHP, JavaScript, TypeScript, React, Next.js, Node.js, Laravel, MySQL, AWS, Cloudflare |
 
 ## Work with me
 
-For a custom plugin, a WooCommerce build or an integration, [message me on Upwork](https://www.upwork.com/freelancers/~01c93dc3823572e49f). For a problem with one of my plugins, use its support forum: [Dynamic Maintenance Mode](https://wordpress.org/support/plugin/dynamic-maintenance-mode/) or [StackPulse](https://wordpress.org/support/plugin/stackpulse/).
+For an AI integration, a web app, a custom plugin or a WooCommerce build, [message me on Upwork](https://www.upwork.com/freelancers/~01c93dc3823572e49f). For a problem with one of my plugins, use its support forum: [Dynamic Maintenance Mode](https://wordpress.org/support/plugin/dynamic-maintenance-mode/) or [StackPulse](https://wordpress.org/support/plugin/stackpulse/).
